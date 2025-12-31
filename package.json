@@ -13,7 +13,7 @@
   "devDependencies": {},
   "dependencies": {
     "fs": "^0.0.1-security",
-    "knex": "<0.20.0",
+    "knex": "<2.5.0",
     "pg": "^8.5.1",
     "pg-connection-string": "^2.5.0",
     "sqlite3": "latest",
